@@ -3,6 +3,11 @@
 > An AI-powered research platform that autonomously analyzed **100 SaaS applications** for Composio integration feasibility — capturing auth methods, API surfaces, MCP availability, and buildability verdicts.
 
 ---
+## 🌐 Live Demo
+
+**Dashboard:** https://a-composio.vercel.app/
+
+Explore the live AI Research Dashboard with interactive analytics, research insights, verification metrics, and real-time visualization.
 
 ## 🎯 Overview
 
