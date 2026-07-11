@@ -5,12 +5,13 @@
  */
 import type { AppResearch, AnalyticsData, PatternInsight, AccuracyReport, VerificationResult } from '../types';
 
-const API_BASE = '/api';
-
+const API_BASE =
+  import.meta.env.VITE_API_URL + "/api";
 // =============================================================================
 // API Fetch Functions
 // =============================================================================
-
+console.log("VITE_API_URL =", import.meta.env.VITE_API_URL);
+console.log("API_BASE =", API_BASE);
 async function parseApiError(res: Response): Promise<Error> {
   let message = `HTTP ${res.status}`;
   try {
